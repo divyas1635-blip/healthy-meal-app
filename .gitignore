@@ -1,0 +1,4 @@
+node_modules
+.env.local
+# Keep .env for configuration
+# .env is intentionally not ignored to share basic config

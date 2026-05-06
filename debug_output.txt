@@ -1,0 +1,20 @@
+Starting debug...
+Status: 200
+Data count: 29
+First meal sample: {
+  "_id": "694ff4017fad9da02971428d",
+  "name": "Quinoa Buddha Bowl",
+  "calories": 420,
+  "type": "lunch",
+  "ingredients": [
+    "Quinoa",
+    "Mixed vegetables",
+    "Avocado",
+    "Chickpeas",
+    "Tahini dressing"
+  ],
+  "__v": 0,
+  "createdAt": "2025-12-27T14:58:09.334Z",
+  "updatedAt": "2025-12-27T14:58:09.334Z"
+}
+Unique types in DB: ["lunch","breakfast","dinner","snack"]
